@@ -1459,8 +1459,8 @@ Feel free to reach out if you'd like to discuss research or explore potential co
 <span class='anchor' id='-workshop'></span>
 # 🛠️ Hosted Workshop
 <ul class="hosted-workshop-list">
-  <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.11.21:</span><span><strong>中国电子学会青年论坛：具身基座模型前沿探索（深圳）</strong>，联合论坛主席。</span></span></li>
-  <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.11.07:</span><span><strong>RLChina 2026：开源基础设施与人才培养（上海）</strong>，论坛主席。</span></span></li>
+  <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.11.21:</span><span><a href="https://mp.weixin.qq.com/s/M4g4sWiz7asTE4ACdA0XpA?scene=1&amp;click_id=6"><strong>中国电子学会青年论坛：具身基座模型前沿探索（深圳）</strong></a>，联合论坛主席。</span></span></li>
+  <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.11.07:</span><span><a href="http://rlchina.org/rlchina_2026/Schedule.html"><strong>RLChina 2026：开源基础设施与人才培养（上海）</strong></a>，论坛主席。</span></span></li>
   <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.10.22 - 2026.10.26:</span><span><strong>奇点科学会议（梦溪）</strong>，会议执行主席。</span></span></li>
   <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.10.01:</span><span>清华大学于超教授等领域学者组织 <a href="https://scale-infra.github.io/iros2026/"><strong>IROS 2026 “Building Scalable Infrastructure for Robot Learning: From Data Scaling to Real-World Deployment” Workshop</strong></a>，徐梦迪、丁琰、光轮和英伟达等受邀分享。<a href="https://mp.weixin.qq.com/s/ZVqPDsye7HkpSlylnl1nDA">活动回顾</a></span></span></li>
   <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.08.22:</span><span>作为联合论坛主席在<a href="https://mp.weixin.qq.com/s/AccH8XkXNTp8rW5FQkLxcQ?scene=1&amp;click_id=16"><strong>2026 世界机器人大会</strong></a>举办具身智能规模化探索论坛，并担任会议及圆桌主持人。</span></span></li>
