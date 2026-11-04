@@ -1466,7 +1466,7 @@ Feel free to reach out if you'd like to discuss research or explore potential co
   <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.08.22:</span><span>作为联合论坛主席在<a href="https://mp.weixin.qq.com/s/AccH8XkXNTp8rW5FQkLxcQ?scene=1&amp;click_id=16"><strong>2026 世界机器人大会</strong></a>举办具身智能规模化探索论坛，并担任会议及圆桌主持人。</span></span></li>
   <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.07.13:</span><span><a href="https://mp.weixin.qq.com/s/oq53lGgo_ucDuUAkp4-HnA"><strong>Post-Training for Robotics Foundation Models Workshop @ RSS 2026</strong></a></span></span></li>
   <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2026.06.13:</span><span>作为联合论坛主席在<a href="https://mp.weixin.qq.com/s/b9tEkD6uZvL7gSJx8lyp8Q"><strong>第 8 届智源大会</strong></a>举办强化学习论坛，并作报告。</span></span></li>
-  <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2025.09.20 - 2025.09.26:</span><span><strong>圆桌论道：CCF 决策智能会议暨 RLChina 2025</strong>，会议程序主席。</span></span></li>
+  <li><span class="hosted-workshop-row"><span class="hosted-workshop-date">2025.09.20 - 2025.09.26:</span><span><a href="http://rlchina.org/rlchina_2025"><strong>圆桌论道：CCF 决策智能会议暨 RLChina 2025</strong></a>，学术论坛主席。</span></span></li>
 </ul>
 
 <span class='anchor' id='-live'></span>
