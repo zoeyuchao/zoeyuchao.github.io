@@ -122,6 +122,21 @@ Feel free to reach out if you'd like to discuss research or explore potential co
   </div>
 </div>
 
+<div class='paper-box floating-card' data-tags="2026, Journal, CCF-B">
+  <div class='paper-box-image'>
+    <div class="badge pulse-accent">RA-L 2026</div>
+    <img src='images/agilepe.png' alt="AgilePE bilateral self-play training, end-to-end control, and real-world UAV deployment overview" width="100%">
+  </div>
+  <div class='paper-box-text'>
+    <h3>AgilePE: Autonomous UAV Pursuit-Evasion via Self-Play Reinforcement Learning</h3>
+    <div class="authors">Wenhao Tang⭐️, Tianyang Chen⭐️, Zhejun Cui, Boyuan Ao, Jiayu Chen, Ruize Zhang, Huidong Liu, Tianyue Wu, Yanxi Hu, Qingmin Liao, Fei Gao📧, Yu Wang📧, <span class="primary-gradient-text">Chao Yu</span>📧</div>
+    <div class="venue">IEEE Robotics and Automation Letters (RA-L 2026)</div>
+    <div class="links">
+      <a href="https://arxiv.org/abs/2608.14135" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+    </div>
+  </div>
+</div>
+
 <div class='paper-box floating-card' data-tags="2026, Preprint">
   <div class='paper-box-image'>
     <div class="badge pulse-accent">arXiv 2026</div>
@@ -1419,6 +1434,10 @@ Feel free to reach out if you'd like to discuss research or explore potential co
 
 <span class='anchor' id='-talks'></span>
 # 🎤 Invited Talks
+- *2026.12.01*: &nbsp;[**GAIR Live：探讨面向具身智能的前沿模型**](images/gair-live-2026-12-01.png)（预告）<br>
+  &nbsp;&nbsp;雷峰网 × AI 科技评论；20:00（北京时间）线上直播，主持人及嘉宾：李弘扬，嘉宾：戴若犁、于超。
+- *2026.11.27*: &nbsp;[**因材施教·具身智能系列讲座第六讲：具身智能的技术迭代与基础设施演进**](https://mp.weixin.qq.com/s/4yppqEHAibWmkQKMFDVS0w)<br>
+  &nbsp;&nbsp;09:00–12:00，清华大学电子工程馆 11 层多功能厅；主讲：于超（清华大学深圳国际研究生院助理教授）。
 - *2026.10.18*: &nbsp;[**第七届 CCF 中国智能机器人学术年会：具身智能体基础设施探索**](https://mp.weixin.qq.com/s/lAeNNG_m71Z6wlc7cYovnQ)
 - *2026.10.16*: &nbsp;[**星河 TALK：机器人如何自主进化？RL × VLA**](https://xhslink.cn/o/5Uj0FwmyzLy)
 - *2026.10.15*: &nbsp;[**学长话前程第 74 期——于超：具身智能强化学习训练与智能体化基础设施探索**](https://mp.weixin.qq.com/s/DLQg0vT97QST-75v3Nd5CQ)
