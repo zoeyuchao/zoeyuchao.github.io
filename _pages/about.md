@@ -1434,7 +1434,16 @@ Feel free to reach out if you'd like to discuss research or explore potential co
 
 <span class='anchor' id='-talks'></span>
 # 🎤 Invited Talks
-- *2026.12.01*: &nbsp;[**GAIR Live：探讨面向具身智能的前沿模型**](images/gair-live-2026-12-01.png)（预告）<br>
+
+<aside class="featured-interview" aria-labelledby="xinhua-interview-title">
+  <div class="featured-interview-meta">
+    <span class="featured-interview-label">新华社采访</span>
+    <time datetime="2026-11-01">2026.11.01</time>
+  </div>
+  <h3 id="xinhua-interview-title"><a href="https://h.xinhuaxmt.com/vh512/share/13354275?docid=13354275&amp;newstype=1001&amp;d=13528ed&amp;time=1793583643747">百台机器人如何“向同伴学习”？</a></h3>
+</aside>
+
+- *2026.12.01*: &nbsp;[**GAIR Live：探讨面向具身智能的前沿模型**](images/gair-live-2026-12-01.png)<br>
   &nbsp;&nbsp;雷峰网 × AI 科技评论；20:00（北京时间）线上直播，主持人及嘉宾：李弘扬，嘉宾：戴若犁、于超。
 - *2026.11.27*: &nbsp;[**因材施教·具身智能系列讲座第六讲：具身智能的技术迭代与基础设施演进**](https://mp.weixin.qq.com/s/4yppqEHAibWmkQKMFDVS0w)<br>
   &nbsp;&nbsp;09:00–12:00，清华大学电子工程馆 11 层多功能厅；主讲：于超（清华大学深圳国际研究生院助理教授）。
@@ -1472,6 +1481,7 @@ Feel free to reach out if you'd like to discuss research or explore potential co
 
 <span class='anchor' id='-interview'></span>
 # 💬 Interview
+- *2026.11.16*: &nbsp;[**DeepTech 专访｜对话清华于超：GPT-6之后，具身智能或进入Token时代**](https://mp.weixin.qq.com/s/7v2JB9RjpYB5OFEYJ3O6eg)
 - *2026.08.13*: &nbsp;[**一场闺蜜式夜谈：读懂学术界女性研究者的坚守与焦虑**](https://mp.weixin.qq.com/s/ThhcmY3niYAIYU73tnf8xg)
 - *2026.08.05*: &nbsp;[**智源专访：具身智能下一步，走向“模型 + 系统”协同**](https://mp.weixin.qq.com/s/KSXKy7nVAQ8eshrBRtGnUA)
 
@@ -1490,6 +1500,8 @@ Feel free to reach out if you'd like to discuss research or explore potential co
 
 <span class='anchor' id='-live'></span>
 # 📺 Team Live
+- *2026.12.02*: &nbsp;臧宏之（青稞）— [**揭秘 96 台真机协同后训练：如何从群体经验中持续进化**](https://weixin.qq.com/sph/Agxwijd3Hq) · [封面](images/team-live-zang-hongzhi-2026-12-02.png)
+- *2026.11.12*: &nbsp;于舒昂（具身智能之心）— **百机协同深度揭秘！群体经验学习如何带领具身走向规模化？** · [封面](images/team-live-yu-shuang-2026-11-12.png)
 - *2026.09.15*: &nbsp;张翼显（具身智能之心）— [**Coding Agent 在具身世界能走多远？Harness VLA 对机器人操作边界的探索**](https://mp.weixin.qq.com/s/E1ODXbz4W0ddO0HRp-tjjQ)
 - *2026.08.08*: &nbsp;张翼显（青稞）— [**从端到端 VLA 到 Harness VLA：面向具身智能与机器人操作任务的记忆增强式执行框架**](qingkeai.online)
 - *2026.07.29*: &nbsp;张翼显（XRobotics）— [**Harness VLA：可持续进化的具身智能体系统**](https://weixin.qq.com/sph/ASMB0IqMPD)

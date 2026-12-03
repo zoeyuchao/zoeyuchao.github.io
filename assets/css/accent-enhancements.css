@@ -832,3 +832,46 @@ body {
     row-gap: 0.15em;
   }
 }
+
+/* Highlight the Xinhua interview without taking it out of Invited Talks. */
+.featured-interview {
+  margin: 1.25rem 0 1.5rem;
+  padding: 1.1rem 1.35rem;
+  border: 1px solid rgba(254, 102, 123, 0.25);
+  border-left: 5px solid #FE667B;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #fff1f4 0%, #f4f8ff 100%);
+  color: #012F63;
+}
+
+.featured-interview-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.8rem;
+  font-size: 0.88em;
+}
+
+.featured-interview-label {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: #012F63;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.featured-interview time {
+  font-variant-numeric: tabular-nums;
+}
+
+.featured-interview h3 {
+  margin: 0.7rem 0 0;
+  font-size: 1.25em;
+  line-height: 1.5;
+}
+
+.featured-interview a {
+  color: inherit;
+  overflow-wrap: anywhere;
+}
