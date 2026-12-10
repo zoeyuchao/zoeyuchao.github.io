@@ -1443,6 +1443,13 @@ Feel free to reach out if you'd like to discuss research or explore potential co
   <h3 id="xinhua-interview-title"><a href="https://h.xinhuaxmt.com/vh512/share/13354275?docid=13354275&amp;newstype=1001&amp;d=13528ed&amp;time=1793583643747">百台机器人如何“向同伴学习”？</a></h3>
 </aside>
 
+- *2026.12.29 - 2026.12.30*: &nbsp;**摩尔线程 MUSA 开发者大会 2026：具身智能技术迭代与基础设施**
+- *2026.12.13*: &nbsp;[**AMD AI 开发者日全球巡回北京站：具身智能强化学习训练与智能体化基础设施探索**](https://mp.weixin.qq.com/s/8ioaDI65KcHeIoBF5yQ40w)
+- *2026.12.12*: &nbsp;**工业互联网与工业智能体产业研讨会（北京）：具身智能的技术迭代与基础设施演进**
+- *2026.12.10*: &nbsp;**中兴通讯 AI 大模型沙龙（北京站）：从交互中学习决策：Agent 的评测、训练与扩展**
+- *2026.12.06*: &nbsp;[**2026 腾冲科学家论坛人工智能论坛青年科学家学术专场：具身智能的技术迭代与基础设施演进**](https://mp.weixin.qq.com/s/1TVYRVpmIPWYwdZYYNpoTg)
+- *2026.12.04*: &nbsp;[**中国具身智能与机器人大会 2026（第 1 届）｜青年学者论坛：具身智能基础模型与智能体学习**](https://mp.weixin.qq.com/s/K1eOFvLbmCdtbNp4J1vQHw)<br>
+  &nbsp;&nbsp;报告题目：具身智能强化学习训练与智能体化基础设施探索。
 - *2026.12.01*: &nbsp;[**GAIR Live：探讨面向具身智能的前沿模型**](images/gair-live-2026-12-01.png)<br>
   &nbsp;&nbsp;雷峰网 × AI 科技评论；20:00（北京时间）线上直播，主持人及嘉宾：李弘扬，嘉宾：戴若犁、于超。
 - *2026.11.27*: &nbsp;[**因材施教·具身智能系列讲座第六讲：具身智能的技术迭代与基础设施演进**](https://mp.weixin.qq.com/s/4yppqEHAibWmkQKMFDVS0w)<br>
