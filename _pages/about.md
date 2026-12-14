@@ -1444,6 +1444,8 @@ Feel free to reach out if you'd like to discuss research or explore potential co
 </aside>
 
 - *2026.12.29 - 2026.12.30*: &nbsp;**摩尔线程 MUSA 开发者大会 2026：具身智能技术迭代与基础设施**
+- *2026.12.19*: &nbsp;[**GAIR 2026 全球人工智能与机器人大会｜具身大脑 & 数据论坛**](https://mp.weixin.qq.com/s/IJycBUOhlxBJJYzFJmFKXw?scene=1&click_id=29)<br>
+  &nbsp;&nbsp;于超：11:00–11:30 大会演讲；11:30–12:15 参与 GAIR Talk（北京时间）。
 - *2026.12.13*: &nbsp;[**AMD AI 开发者日全球巡回北京站：具身智能强化学习训练与智能体化基础设施探索**](https://mp.weixin.qq.com/s/8ioaDI65KcHeIoBF5yQ40w)
 - *2026.12.12*: &nbsp;**工业互联网与工业智能体产业研讨会（北京）：具身智能的技术迭代与基础设施演进**
 - *2026.12.10*: &nbsp;**中兴通讯 AI 大模型沙龙（北京站）：从交互中学习决策：Agent 的评测、训练与扩展**
