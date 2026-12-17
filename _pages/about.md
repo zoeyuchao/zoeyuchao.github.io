@@ -1431,6 +1431,8 @@ Feel free to reach out if you'd like to discuss research or explore potential co
 # 🧑‍⚖️ Academic Service
 - **Area Chair, International Conference on Machine Learning (ICML, CCF-A)**
 - **Area Chair, International Conference on Learning Representations (ICLR, CCF-A)**
+- **Reviewer, IEEE Transactions on Robotics (TRO)**
+- **Reviewer, IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)**
 
 <span class='anchor' id='-talks'></span>
 # 🎤 Invited Talks
